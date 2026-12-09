@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>XdwdQwerty123zzdw.dll — winter bio</title>
+<meta name="description" content="зимняя био-страница XdwdQwerty123zzdw.dll · zxc_009">
+<meta name="author" content="XdwdQwerty123zzdw.dll">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="XdwdQwerty123zzdw.dll — winter bio">
+<meta property="og:description" content="зимняя био-страница · zxc_009 · чёрный снег, тихие клетки и музыка">
+<meta property="og:image" content="assets/avatar.png">
+<meta property="og:site_name" content="XdwdQwerty123zzdw.dll">
+<meta name="twitter:card" content="summary">
+<link rel="preload" as="image" href="assets/avatar.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23000000'/%3E%3Cpath d='M84 16 16 45l27 8 8 25 14-24z' fill='%23bfe9ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="flake-arm" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M0 -46V46"/>
+      <path d="M0 -34 -10 -44M0 -34 10 -44M0 -22 -8 -30M0 -22 8 -30"/>
+      <path d="M0 34 -10 44M0 34 10 44M0 22 -8 30M0 22 8 30"/>
+    </g>
+    <g id="flake">
+      <use href="#flake-arm"/>
+      <use href="#flake-arm" transform="rotate(60)"/>
+      <use href="#flake-arm" transform="rotate(120)"/>
+    </g>
+  </defs>
+</svg>
+
+<canvas id="grid" aria-hidden="true"></canvas>
+<canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="grain" aria-hidden="true"></div>
+
+<main class="stage" id="stage">
+  <div id="app"></div>
+  <footer class="foot">
+    <span class="foot-flake"><svg viewBox="-50 -50 100 100"><use href="#flake"/></svg></span>
+    <span>XdwdQwerty123zzdw.dll</span>
+    <i></i>
+    <span>winter build · 2026</span>
+    <i></i>
+    <span>made of snow &amp; silence</span>
+  </footer>
+</main>
+
+<audio id="audio" src="1.mp3" loop preload="auto"></audio>
+
+<div class="dock" id="dock" aria-label="плеер"></div>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor-glow"></div>
+  <div class="plane">
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <path class="plane-body" d="M36.5 3.5 3.2 17.4l11.6 4.2 4.3 12.4 6.2-11.7z"/>
+      <path class="plane-fold" d="M14.8 21.6 36.5 3.5 25.3 22.3z"/>
+    </svg>
+  </div>
+</div>
+
+<div class="boot" id="boot" role="dialog" aria-label="вход на страницу">
+  <div class="boot-flake" aria-hidden="true"><svg viewBox="-50 -50 100 100"><use href="#flake"/></svg></div>
+  <div class="boot-inner">
+    <p class="boot-kicker">personal bio · winter edition</p>
+    <h1 class="boot-title">XdwdQwerty123zzdw<span>.dll</span></h1>
+    <p class="boot-sub">чёрный снег, тихие клетки и маленький самолётик</p>
+    <button class="boot-btn" id="enter" type="button">
+      <span>войти</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+    </button>
+    <p class="boot-note"><span class="live-dot"></span> нажми, чтобы включить музыку</p>
+  </div>
+  <div class="boot-snow" aria-hidden="true"></div>
+</div>
+
+<div class="lock" id="lock" aria-hidden="true">
+  <div class="lock-grid" aria-hidden="true"></div>
+  <div class="lock-inner">
+    <div class="lock-flake" aria-hidden="true"><svg viewBox="-50 -50 100 100"><use href="#flake"/></svg></div>
+    <p class="lock-code">error 0x1F4D3V</p>
+    <h2 class="lock-title" data-text="доступ закрыт">доступ закрыт</h2>
+    <p class="lock-text">обнаружена попытка реверса.<br>закрой инструменты разработчика и обнови страницу.</p>
+    <button class="lock-btn" id="reload" type="button">перезагрузить</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><div class="noscript">для этой страницы нужен javascript</div></noscript>
+
+<script src="js/app.pkg.js"></script>
+</body>
+</html>
